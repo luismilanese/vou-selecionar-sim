@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS User Select Text</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>CSS User Select</h1>
+            <p>Permite seleção de texto em toda a página</p>
+        </div>
+
+        <div class="content">
+            <div class="status-section">
+                <div class="status-indicator" id="statusIndicator">
+                    <span class="status-dot" id="statusDot"></span>
+                    <span class="status-text" id="statusText">Carregando...</span>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="toggleBtn" class="btn btn-primary">
+                    <span id="toggleText">Alternar</span>
+                </button>
+
+                <div class="button-group">
+                    <button id="enableBtn" class="btn btn-success">Ativar</button>
+                    <button id="disableBtn" class="btn btn-danger">Desativar</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p class="description">
+                Esta extensão modifica o CSS da página atual para permitir a seleção de texto em todos os elementos,
+                mesmo aqueles que normalmente não permitem seleção.
+            </p>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
